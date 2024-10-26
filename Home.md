@@ -2,10 +2,10 @@
 This is the landing page for the Game Off 2024 Wiki.
 
 ## Crew
-Anne Truong | Production
-Eddy Taylor | Art Department
-Jeremy | Technical Artist
-Jazz | Programmer
+* Anne Truong | Production
+* Eddy Taylor | Art Department
+* Jeremy | Technical Artist
+* Jazz | Programmer
 
 
 ## Resources
