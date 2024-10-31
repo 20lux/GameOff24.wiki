@@ -1,5 +1,6 @@
 # Welcome
 This is the landing page for the Game Off 2024 Wiki.
+This game is built using Unity 6.
 
 ## Crew
 * Anne Truong | Production
