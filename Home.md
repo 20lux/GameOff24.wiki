@@ -20,7 +20,7 @@ In a heart-wrenching moment, one brother is accidentally pushed, tumbling into t
 
 ## Resources
 [Moodboard](https://au.pinterest.com/MrEddyTaylor/game-off-2024-moodboard/)
-[Pitch Deck] (https://docs.google.com/presentation/d/1K8QokkpCZaO_i3yLC6kwlwty9ZqOLEldSk9YONIe4x4/edit?usp=sharing)
+[Pitch Deck](https://docs.google.com/presentation/d/1K8QokkpCZaO_i3yLC6kwlwty9ZqOLEldSk9YONIe4x4/edit?usp=sharing)
 
 ## Concept Art
 ![The Fall_exterior](https://github.com/user-attachments/assets/6641de83-6ab8-4173-8298-2ea12f1fbc2c)
