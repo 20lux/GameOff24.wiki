@@ -9,7 +9,14 @@ This game is built using Unity 6.
 * Jazz | Programmer
 
 ## Synopsis
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+In this evocative narrative, you play as the protagonist, a grieving boy who reflects on the tragic events that lead to his brother's death. The timing of his secret confession remains ambiguous—could it be as an older man in a therapist's office, on a witness stand in a courtroom, or even sometime after the incident with his parents? It’s his secret and it's killing him inside.
+
+Loosely inspired by the story of Romulus and Remus. This story begins with two brothers embarking on a day of adventure, filled with games and exploration. As they wander deeper into a mysterious forest things get weirder and scarier. The boys make their way up some cliffs and take in their accomplishments. 
+
+Amid their playful banter, a minor disagreement escalates into a physical confrontation. As the boy’s anger intensifies, his character transforms into a fierce wolf creature, embodying a vicious and snarling rage. In this primal state, he turns on those closest to him, overpowering his little cub brother.
+
+In a heart-wrenching moment, one brother is accidentally pushed, tumbling into the abyss below. The loss is devastating and irreversible.
+
 
 ## Resources
 [Moodboard](https://au.pinterest.com/MrEddyTaylor/game-off-2024-moodboard/)
