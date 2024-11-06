@@ -19,8 +19,8 @@ In a heart-wrenching moment, one brother is accidentally pushed, tumbling into t
 
 
 ## Resources
+[Story](https://docs.google.com/document/d/1XkGf2PRgbmpJyC7RVXjNeNSjwYGqTgR_TfIQDec_pIo/edit?usp=sharing)
 [Moodboard](https://au.pinterest.com/MrEddyTaylor/game-off-2024-moodboard/)
-
 [Pitch Deck](https://docs.google.com/presentation/d/1K8QokkpCZaO_i3yLC6kwlwty9ZqOLEldSk9YONIe4x4/edit?usp=sharing)
 
 ## Concept Art
