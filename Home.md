@@ -18,9 +18,9 @@ In a moment of uncontrollable rage, the younger brother’s anger transforms him
 
 The game explores themes of guilt, memory, and the consequences of violence, as the boy relives this tragic moment and confronts the deep emotional scars that linger. As the narrative unfolds, the player is drawn into the boy’s tortured mind, uncovering fragments of his past while grappling with the weight of a secret that may never be fully forgiven.
 
-##Story Beats
+## Story Beats
 
-Opening 
+### Opening 
 The game begins with a slow, haunting walk through an endless black void, where the only source of light comes from a distant doorway. Five irregular openings stretch out before you, each one varying in length and shape. They could be the cold, prison-like bars of a jail cell, the crumbling columns of a lost Roman empire, or the desperate fingers of a hand reaching upwards, seeking salvation. The ambiguity of the scene sets a tone of mystery, leaving the player to wonder what these symbols truly represent.
 
 
