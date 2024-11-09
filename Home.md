@@ -22,6 +22,7 @@ The game explores themes of guilt, memory, and the consequences of violence, as 
 
 ### Opening 
 The game begins with a slow, haunting walk through an endless black void, where the only source of light comes from a distant doorway. Five irregular openings stretch out before you, each one varying in length and shape. They could be the cold, prison-like bars of a jail cell, the crumbling columns of a lost Roman empire, or the desperate fingers of a hand reaching upwards, seeking salvation. The ambiguity of the scene sets a tone of mystery, leaving the player to wonder what these symbols truly represent.
+![Opening copy](https://github.com/user-attachments/assets/b7c69953-3cfb-45ee-8af6-d977818cc6b1)
 
 ### Courtyard 
 Stage 01 gently immerses the player into this mysterious world, guiding them through the lower levels of an imposing estate. As they explore the courtyard, the stark contrast of the black-and-white environment unfolds, setting the tone for the game's eerie atmosphere and inviting them to uncover the secrets lurking within.
