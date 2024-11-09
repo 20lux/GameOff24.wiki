@@ -23,23 +23,21 @@ The game explores themes of guilt, memory, and the consequences of violence, as 
 ### Opening 
 The game begins with a slow, haunting walk through an endless black void, where the only source of light comes from a distant doorway. Five irregular openings stretch out before you, each one varying in length and shape. They could be the cold, prison-like bars of a jail cell, the crumbling columns of a lost Roman empire, or the desperate fingers of a hand reaching upwards, seeking salvation. The ambiguity of the scene sets a tone of mystery, leaving the player to wonder what these symbols truly represent.
 
-
-
-Courtyard 
+### Courtyard 
 Stage 01 gently immerses the player into this mysterious world, guiding them through the lower levels of an imposing estate. As they explore the courtyard, the stark contrast of the black-and-white environment unfolds, setting the tone for the game's eerie atmosphere and inviting them to uncover the secrets lurking within.
 
-Home 
+### Home 
 Beyond the courtyard, we venture into a grand interior space, where towering stairs and sweeping arches dominate the center, beckoning us upward. Our instinct compels us to climb, to reach the top, as the structure rises around us like a maze of memories. As we ascend, jumping from ledge to ledge, we uncover four fragments of the past. Each one a vivid moment of brotherly love and adventure. With each fragment activated, a cherished memory comes to life: the carefree joy of swinging on a swing set, the warmth of camping in the backyard beneath a starry sky, the imagination-fueled antics of pretending to be superheroes, and the thrill of building a go-kart from scratch.
 
-Bridge 
+### Bridge 
 Leaving the safety of the family home, we take our first bold step into the unknown, crossing a long, shadowed tunnel bridge that seems to stretch on endlessly. Halfway across, something catches our eye, an opening leading to a narrow viewing platform. We pause, drawn to the eerie sight below. From this vantage point, we gaze down into a vast, foreboding pit, its depths hidden in shadow. Rising from the darkness is a strange, towering structure—something between a monolith and a relic of another age. Its features are vague, undefined, as if caught between reality and abstraction. The structure looms, silently beckoning, its true nature a mystery. Perhaps, as we continue our journey, its form will reveal itself in time, but for now, it stands as an enigmatic marker in the landscape of the unknown.
 
-Forest 
+### Forest 
 Beyond the safety of their family home, the boys set out on their journey. They arrive at an arched gateway, formed from twisted, dead trees. A stark contrast to the familiar world they’ve known. This marks the first shift in their surroundings, as the landscape transforms from rigid, architectural structures into something more surreal and dreamlike. With no fear and only the thrill of exploring the unknown, the boys press forward.  
 
 They wander into a dark, irregular forest where the trees twist into sharp, jagged shapes, evoking the mood of German Expressionism. The trees themselves appear to move, spinning on massive rotating discs, disorienting and guiding them in circles like a carnival ride, deliberately keeping them trapped in this strange place. Determined, the boys push through the disorienting maze, eventually finding their way out and overcoming the forest's disorienting grip.
 
-Eyes
+### Eyes
 Having escaped the forest, we pause to catch our breath and gather our resolve. Before us stands a precarious tower, an imposing structure unlike anything we’ve encountered. Its dangerous ramps and teetering spires stretch toward the sky, reminiscent of something out of *The Cabinet of Dr. Caligari*. It is the ultimate test—an insurmountable challenge awaiting two brothers daring enough to climb.
 
 As they begin their ascent, a chilling presence makes itself known. From the pitch-black shadows, hundreds of eyes slowly open, their lids peeling back as they fixate on the boys. The eyes, eerie and unsettling, seem straight out of *The Twilight Zone*, watching their every move, waiting for a mistake, a misstep. Some eyes offer a fleeting glimmer of light, guiding their way, but these are few and far between.
@@ -49,7 +47,7 @@ The forest, though frightening, was a world of wonder and excitement. But this�
 With skill, focus, and unshakable determination, the boys reach the summit.
 
 
-Peak
+### Peak
 Ahead of us stretches a long hallway, twisting and bending, its path uncertain. At its end, a lone room juts out over the pit we glimpsed earlier from the bridge. As we approach the edge, the dizzying height makes its presence known. The wind howls, tugging at us, and for a moment, a shiver of acrophobia crawls up our spines. 
 
 Before us stands the massive structure, its abstract form now slightly more defined, though still enigmatic. It's a puzzle, if we could rotate these pieces just right, we might uncover the answer we seek. 
