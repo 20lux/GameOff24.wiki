@@ -1,6 +1,5 @@
-# Welcome
-This is the landing page for the Game Off 2024 Wiki.
-This game is built using Unity 6.
+# Game Description
+The Fall is a puzzle-platformer that takes you on a journey through the fragmented mind of a man lost in his own thoughts. Relive cherished childhood memories with his brother, but beware beneath the surface lies a shadowy presence, hidden in the darkest corners of his consciousness.
 
 ## Crew
 * Anne Truong | Production
